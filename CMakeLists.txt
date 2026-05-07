@@ -5,6 +5,11 @@ cmake_minimum_required(VERSION 3.2)
 
 project(linuxdeployqt)
 
+SET(QT_SDK_DIR /home/zcwang/localpkg/install/qt CACHE PATH "QT SDK DIR" FORCE)
+message("在CMAKE中配置 QT_SDK_DIR 选项指定QT路径; 当前路径: ${QT_SDK_DIR}")
+
+list(APPEND CMAKE_PREFIX_PATH ${QT_SDK_DIR})
+
 find_program(GIT git)
 
 if("${GIT}" STREQUAL "GIT-NOTFOUND")

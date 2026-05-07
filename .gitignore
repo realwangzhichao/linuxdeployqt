@@ -37,3 +37,6 @@ Makefile*
 CMakeLists.txt.user
 
 .idea
+
+# build results
+build/*
